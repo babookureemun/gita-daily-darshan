@@ -10,12 +10,14 @@ private let gold = Color(red:0.83,green:0.57,blue:0.25)
 
 struct RootView: View {
     private let data = BundledData.load()
+    // Test hook: launching with `-startTab N` opens tab N (0 Today ... 3 Settings). Used by CI screenshots.
+    @State private var tab = min(max(UserDefaults.standard.integer(forKey:"startTab"),0),3)
     var body: some View {
-        TabView {
-            TodayView(catalog:data.0,calendar:data.1).tabItem { Label("Today",systemImage:"sun.max") }
-            LibraryView(catalog:data.0).tabItem { Label("Chapters",systemImage:"book.closed") }
-            WallpaperView(catalog:data.0,calendar:data.1).tabItem { Label("Wallpaper",systemImage:"photo") }
-            AboutView(catalog:data.0,calendar:data.1).tabItem { Label("Settings",systemImage:"gearshape") }
+        TabView(selection:$tab) {
+            TodayView(catalog:data.0,calendar:data.1).tabItem { Label("Today",systemImage:"sun.max") }.tag(0)
+            LibraryView(catalog:data.0).tabItem { Label("Chapters",systemImage:"book.closed") }.tag(1)
+            WallpaperView(catalog:data.0,calendar:data.1).tabItem { Label("Wallpaper",systemImage:"photo") }.tag(2)
+            AboutView(catalog:data.0,calendar:data.1).tabItem { Label("Settings",systemImage:"gearshape") }.tag(3)
         }.tint(Color(red:0.60,green:0.29,blue:0.12))
     }
 }
