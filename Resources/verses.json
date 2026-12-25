@@ -1,0 +1,177 @@
+{
+  "version": "prototype-0.1",
+  "status": "prototype",
+  "records": [
+    {
+      "id": {
+        "chapter": 1,
+        "verse": 1
+      },
+      "text": "Dhritarashtra asks Sanjaya what his sons and the sons of Pandu did when they assembled on the sacred field of Kurukshetra, ready for battle.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 2,
+        "verse": 47
+      },
+      "text": "Your responsibility is to act, not to possess the results. Do not act solely for reward, and do not become attached to inaction.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 4,
+        "verse": 7
+      },
+      "text": "Whenever dharma declines and wrongdoing rises, Krishna manifests himself.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 4,
+        "verse": 8
+      },
+      "text": "To safeguard the righteous, overcome wrongdoing and restore dharma, Krishna manifests from age to age.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 9,
+        "verse": 26
+      },
+      "text": "Krishna accepts even a humble offering of a leaf, flower, fruit or water when it is given with devotion and sincerity.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 9,
+        "verse": 34
+      },
+      "text": "Keep your mind and devotion directed toward Krishna, worship him and bow to him; with this dedication, you will come to him.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 12,
+        "verse": 13
+      },
+      "text": "The devotee who harbours no hatred, is friendly and compassionate, free from possessiveness and ego, steady in joy and sorrow, and forgiving, is dear to Krishna.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 12,
+        "verse": 14
+      },
+      "text": "The devotee who is always content, disciplined, self-controlled and firm in resolve, dedicating mind and understanding to Krishna, is dear to him.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 12,
+        "verse": 15
+      },
+      "text": "One who causes no distress to the world and is not disturbed by it, free from agitation, fear and excitement, is dear to Krishna.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 12,
+        "verse": 16
+      },
+      "text": "The devotee who is free of expectation, pure, capable, impartial and untroubled, and gives up self-serving undertakings, is dear to Krishna.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 12,
+        "verse": 17
+      },
+      "text": "One who neither exults nor hates, neither grieves nor desires, and lets go of attachment to favourable and unfavourable outcomes, is dear to Krishna.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 12,
+        "verse": 18
+      },
+      "text": "One who remains even-minded toward friend and enemy, honour and dishonour, heat and cold, pleasure and pain, and is free of attachment, embodies steady devotion.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 12,
+        "verse": 19
+      },
+      "text": "The devotee who is steady amid praise and blame, restrained in speech, content with what comes, unattached to dwelling and firm in understanding, is dear to Krishna.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 12,
+        "verse": 20
+      },
+      "text": "Those who faithfully live by these teachings of devotion, holding Krishna as their highest goal, are especially dear to him.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 13,
+        "verse": 1
+      },
+      "text": "Arjuna asks Krishna to explain nature and spirit, the field and its knower, knowledge and that which is to be known.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 13,
+        "verse": 2
+      },
+      "text": "Krishna explains that this body is called the field, and the one who knows it is called the knower of the field.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 13,
+        "verse": 35
+      },
+      "text": "Those who discern the difference between the field and its knower, and understand liberation from material nature, reach the supreme.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 18,
+        "verse": 66
+      },
+      "text": "Let go of all other supports and seek refuge in Krishna alone; he assures Arjuna of freedom from wrongdoing and tells him not to grieve.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    },
+    {
+      "id": {
+        "chapter": 18,
+        "verse": 78
+      },
+      "text": "Sanjaya concludes that where Krishna, lord of yoga, and Arjuna, the archer, stand together, there are prosperity, victory, well-being and righteousness.",
+      "attribution": "Original English explanatory meaning (prototype; not an edition translation)",
+      "kind": "meaning"
+    }
+  ]
+}

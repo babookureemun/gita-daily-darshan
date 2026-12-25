@@ -1,0 +1,53 @@
+// !$*UTF8*$!
+{
+archiveVersion = 1;
+classes = {};
+objectVersion = 56;
+objects = {
+190387756394306A1AE5B542 = { isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 0.1.0; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; PRODUCT_BUNDLE_IDENTIFIER = ca.baboo.GitaDailyDarshan.Widget; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Resources/WidgetInfo.plist; SKIP_INSTALL = YES; APPLICATION_EXTENSION_API_ONLY = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"; }; name = Release; };
+193BE1B88D9916F614DCFAD6 = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "GitaDailyDarshan.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+212F6FC6C8376DD620CE9B15 = { isa = PBXBuildFile; fileRef = FE76280465A69E3DBEBFCC6C; };
+2B97368320ABE560E29E057A = { isa = PBXBuildFile; fileRef = C9851701EA13522BEB043216; };
+2D81737A052BBAAD15A6D3C1 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (9291E9DBD891161FD87331D9, 7275616D7EDD3F256AB549FA,); runOnlyForDeploymentPostprocessing = 0; };
+31BF0E7412C397E367F30045 = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Resources/WidgetInfo.plist"; sourceTree = "SOURCE_ROOT"; };
+364863F9F2E558B0F50473FC = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (81D3B65968647CA6C3022F60, 212F6FC6C8376DD620CE9B15, 52CB7E582BC6D813B782C270,); runOnlyForDeploymentPostprocessing = 0; };
+37692FECA5501B9202983BBA = { isa = PBXContainerItemProxy; containerPortal = 98F54143AB4E86B28C3AFEE0; proxyType = 1; remoteGlobalIDString = C307834663AF4F6B75329E7E; remoteInfo = GitaWidget; };
+46863FBD82DA2B49937030E3 = { isa = PBXBuildFile; fileRef = 9BD9574B5FECADDC1BAB2AE4; };
+4D0F284EEFBB6AF2A8FE4064 = { isa = PBXFileReference; explicitFileType = wrapper.app-extension; includeInIndex = 0; path = "GitaWidget.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+52CB7E582BC6D813B782C270 = { isa = PBXBuildFile; fileRef = 9CCD11486CB5CFFBAC839C56; };
+54E535E8F5D370336CD8471A = { isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 0.1.0; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; PRODUCT_BUNDLE_IDENTIFIER = ca.baboo.GitaDailyDarshan.Widget; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Resources/WidgetInfo.plist; SKIP_INSTALL = YES; APPLICATION_EXTENSION_API_ONLY = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"; }; name = Debug; };
+5A5E0CC5A32510FFCA6145F1 = { isa = PBXBuildFile; fileRef = 8719E1B66085A7CC57E3FBB7; };
+6486A225D2297DFA977BF037 = { isa = PBXBuildFile; fileRef = A06CD63972B172D9650F2916; };
+657EE81F72B04E344AD48704 = { isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; TARGETED_DEVICE_FAMILY = "1"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; ENABLE_USER_SCRIPT_SANDBOXING = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; DEBUG_INFORMATION_FORMAT = "dwarf"; }; name = Debug; };
+7275616D7EDD3F256AB549FA = { isa = PBXBuildFile; fileRef = 8E1860ABC6D163C030358DA2; };
+7675FF298948F8D92F075D60 = { isa = PBXBuildFile; fileRef = 4D0F284EEFBB6AF2A8FE4064; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, );}; };
+7683A40AB86681224A5404DF = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+78AE8C6BEB2A40A6D824CCEE = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+79E887E2CE90C5962FE423C9 = { isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 0.1.0; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; PRODUCT_BUNDLE_IDENTIFIER = ca.baboo.GitaDailyDarshan; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Gita Daily Darshan"; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait; }; name = Debug; };
+81D3B65968647CA6C3022F60 = { isa = PBXBuildFile; fileRef = 9BD9574B5FECADDC1BAB2AE4; };
+83C75967C75D3DA51DDAAA24 = { isa = PBXTargetDependency; target = C307834663AF4F6B75329E7E; targetProxy = 37692FECA5501B9202983BBA; };
+8719E1B66085A7CC57E3FBB7 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/Core/GitaCore.swift"; sourceTree = "SOURCE_ROOT"; };
+8E1860ABC6D163C030358DA2 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/Widget/GitaWidget.swift"; sourceTree = "SOURCE_ROOT"; };
+907B1C561DCDE91B42A2CE38 = { isa = PBXBuildFile; fileRef = FE76280465A69E3DBEBFCC6C; };
+9291E9DBD891161FD87331D9 = { isa = PBXBuildFile; fileRef = 8719E1B66085A7CC57E3FBB7; };
+971ED9D05B25DB6C4D7680D4 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (5A5E0CC5A32510FFCA6145F1, 6486A225D2297DFA977BF037, 2B97368320ABE560E29E057A,); runOnlyForDeploymentPostprocessing = 0; };
+98F54143AB4E86B28C3AFEE0 = { isa = PBXProject; attributes = {LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; }; buildConfigurationList = A38EA6A0355251B4AFD1725C; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = EBA53A8BAE2CC101BA1314A1; productRefGroup = FBDC4F23F93125BBEEAE800C; projectDirPath = ""; projectRoot = ""; targets = (D0E2ABC3D80FE1067E8AD8ED, C307834663AF4F6B75329E7E,); };
+9BD9574B5FECADDC1BAB2AE4 = { isa = PBXFileReference; lastKnownFileType = text.json; path = "Resources/verses.json"; sourceTree = "SOURCE_ROOT"; };
+9CCD11486CB5CFFBAC839C56 = { isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Resources/Assets.xcassets"; sourceTree = "SOURCE_ROOT"; };
+A00081F140AF3EF4697FAB53 = { isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 0.1.0; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; PRODUCT_BUNDLE_IDENTIFIER = ca.baboo.GitaDailyDarshan; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Gita Daily Darshan"; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait; }; name = Release; };
+A06CD63972B172D9650F2916 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/App/GitaApp.swift"; sourceTree = "SOURCE_ROOT"; };
+A38EA6A0355251B4AFD1725C = { isa = XCConfigurationList; buildConfigurations = (657EE81F72B04E344AD48704, AA45CF0082C822F46E1F835F,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+AA45CF0082C822F46E1F835F = { isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; TARGETED_DEVICE_FAMILY = "1"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; ENABLE_USER_SCRIPT_SANDBOXING = YES; SWIFT_OPTIMIZATION_LEVEL = "-O"; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; }; name = Release; };
+BAC90637C7308F4269EBF1E6 = { isa = XCConfigurationList; buildConfigurations = (54E535E8F5D370336CD8471A, 190387756394306A1AE5B542,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+C307834663AF4F6B75329E7E = { isa = PBXNativeTarget; buildConfigurationList = BAC90637C7308F4269EBF1E6; buildPhases = (2D81737A052BBAAD15A6D3C1, 7683A40AB86681224A5404DF, FE608D3A8638F8175D740C08,); buildRules = (); dependencies = (); name = GitaWidget; productName = GitaWidget; productReference = 4D0F284EEFBB6AF2A8FE4064; productType = "com.apple.product-type.app-extension"; };
+C9851701EA13522BEB043216 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/App/Wallpaper.swift"; sourceTree = "SOURCE_ROOT"; };
+CFFF27C96089B93150F3553B = { isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (7675FF298948F8D92F075D60,); name = "Embed App Extensions"; runOnlyForDeploymentPostprocessing = 0; };
+D0E2ABC3D80FE1067E8AD8ED = { isa = PBXNativeTarget; buildConfigurationList = D356DF91C6C43D66507C6481; buildPhases = (971ED9D05B25DB6C4D7680D4, 78AE8C6BEB2A40A6D824CCEE, 364863F9F2E558B0F50473FC, CFFF27C96089B93150F3553B,); buildRules = (); dependencies = (83C75967C75D3DA51DDAAA24,); name = GitaDailyDarshan; productName = GitaDailyDarshan; productReference = 193BE1B88D9916F614DCFAD6; productType = "com.apple.product-type.application"; };
+D356DF91C6C43D66507C6481 = { isa = XCConfigurationList; buildConfigurations = (79E887E2CE90C5962FE423C9, A00081F140AF3EF4697FAB53,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+EBA53A8BAE2CC101BA1314A1 = { isa = PBXGroup; children = (8719E1B66085A7CC57E3FBB7, A06CD63972B172D9650F2916, C9851701EA13522BEB043216, 8E1860ABC6D163C030358DA2, 9BD9574B5FECADDC1BAB2AE4, FE76280465A69E3DBEBFCC6C, 31BF0E7412C397E367F30045, 9CCD11486CB5CFFBAC839C56, FBDC4F23F93125BBEEAE800C,); sourceTree = "<group>"; };
+FBDC4F23F93125BBEEAE800C = { isa = PBXGroup; children = (193BE1B88D9916F614DCFAD6, 4D0F284EEFBB6AF2A8FE4064,); name = Products; sourceTree = "<group>"; };
+FE608D3A8638F8175D740C08 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (46863FBD82DA2B49937030E3, 907B1C561DCDE91B42A2CE38,); runOnlyForDeploymentPostprocessing = 0; };
+FE76280465A69E3DBEBFCC6C = { isa = PBXFileReference; lastKnownFileType = text.json; path = "Resources/calendar.json"; sourceTree = "SOURCE_ROOT"; };
+};
+rootObject = 98F54143AB4E86B28C3AFEE0;
+}
