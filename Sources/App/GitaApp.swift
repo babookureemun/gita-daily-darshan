@@ -197,9 +197,9 @@ struct AboutView: View {
                 }
                 Section("Offline content") {
                     LabeledContent("Texts",value:"\(catalog.records.count) / 701")
-                    LabeledContent("Edition",value:catalog.status == "approved" ? "Approved" : "Prototype meanings")
+                    LabeledContent("Edition",value:catalog.status == "approved" ? "Annie Besant, 1922" : "Prototype meanings")
                     LabeledContent("Calendar",value:calendar.approved ? "Approved" : "Pending review")
-                    Text("The preview uses original explanatory meanings; a rights-cleared complete edition is required before release.")
+                    Text(catalog.status == "approved" ? "English translation by Annie Besant, 4th edition (Madras, 1922). Public domain; text from Wikisource." : "The preview uses original explanatory meanings; a rights-cleared complete edition is required before release.")
                 }
                 Section("Privacy") {
                     Text("No account, tracking, location permission, network calls or paid API keys. Data is bundled on device.")

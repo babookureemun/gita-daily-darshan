@@ -17,7 +17,7 @@ Prepared for Baboo Kureemun. This is the first development milestone implementin
 
 This is **source code for a prototype**, not a signed or compiled iPhone application. The development environment is Linux with no Xcode or Swift compiler. The Swift syntax and iOS API integration need a real Xcode build, device testing, and any necessary corrections. Do not buy developer membership or upgrade your Mac just to review this ZIP.
 
-Exactly **19 of 701** texts are bundled in v0.1, as **original English explanatory meanings**, explicitly labeled instead of claiming they are Swami Sivananda's or another translator's wording. All 701 references are present; missing texts honestly say pending. No complete translation is included until the edition is verified for rights and numbering. Sanskrit/IAST, French and reviewed devotional text/art are not included in this prototype. No external data snapshot has been imported.
+All **701 of 701** verses are bundled in Annie Besant's public-domain English translation (4th edition, Madras, 1922), from the proofread Wikisource transcription, with the Sanskrit for each verse. See `SourceText/README.md` for the source, the clean-up rules and how to rebuild. The original 19 explanatory meanings from v0.1 have been replaced.
 
 There are **no approved calendar dates yet**. The day-to-day app will not label a real date as Kartik or a festival until authoritative Oakville/Toronto Vaishnava dates have been imported. Preview is isolated and cannot affect widgets or real wallpaper. Theme uses native colors, not a portrait of a deity. No claim of real calendar coverage or clip-free rendering on all phones is made.
 
